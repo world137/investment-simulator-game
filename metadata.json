@@ -1,0 +1,6 @@
+{
+  "name": "Market Master: Investment Sim",
+  "description": "An educational investment simulator where you trade stocks, crypto, gold, oil, and real estate to learn market dynamics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI-powered news events"]
+}
